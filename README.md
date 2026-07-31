@@ -1,7 +1,7 @@
 # Retail Sales Exploratory Data Analysis (MySQL)
 
 ## Project Overview
-This project performs an end-to-end Exploratory Data Analysis (EDA) on a retail sales dataset using MySQL. The objective is to validate data health, extract baseline summary statistics, and uncover actionable insights regarding sales performance, product trends, and customer purchasing behavior.
+This project performs an end-to-end Exploratory Data Analysis on a retail sales dataset using MySQL. The objective is to validate data health, extract baseline summary statistics, and uncover actionable insights regarding sales performance, product trends, and customer purchasing behavior.
 
 ## Core EDA Phases & SQL Techniques
 
